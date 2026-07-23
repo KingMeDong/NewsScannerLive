@@ -1,0 +1,46 @@
+name: Provider or data-source request
+description: Contact the NewsScanner operator about automated access, attribution, licensing, or source data.
+title: "[Provider request] "
+labels: []
+body:
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Request type
+      options:
+        - Request-rate or traffic concern
+        - Attribution or licensing requirement
+        - Endpoint change or retirement
+        - Source-data correction
+        - Pause or review automated access
+        - Other provider request
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider or organization
+      description: Name of the source provider or organization you represent.
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Relevant public source URL
+      description: Link to the affected API, page, dataset, or policy when available.
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain the request and any action or response you need from the NewsScanner operator.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public-information
+    attributes:
+      label: Public information
+      options:
+        - label: I understand that this issue is public and contains no credentials or sensitive personal information.
+          required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NewsScanner automated data client information
+    url: https://github.com/KingMeDong/NewsScannerLive
+    about: Read how the NewsScanner client identifies itself and accesses public data sources.
